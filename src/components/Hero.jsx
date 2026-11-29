@@ -27,7 +27,7 @@ const Hero = () => (
         Slaty helps students find academic support, connect with tutors, understand challenging subjects, and access learning resources that make studying more engaging.
       </div>
       <div className="flex sm:flex-row flex-col gap-5 mx-auto justify-center items-center mt-10">
-        <a href="https://drive.google.com/file/d/190LMbZEb6h3jnZzn1WLJBpi6ZfYaNbjp/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">
+        <a href="https://play.google.com/store/apps/details?id=com.AbasifrekeEyo.slaty" target="_blank" rel="noopener noreferrer">
           <div className="flex justify-center px-5 sm:px-10 py-3 sm:py-5 sm:text-xl mx-auto hover:bg-[#ff9e3d] hover:cursor-pointer items-center border-spacing-3 border-opacity-10 border border-grey bg-orange rounded-lg w-fit">
             Download <BiDownArrowAlt className="bg-white bg-opacity-0 mx-2 text-2xl -rotate-45" />
           </div>
