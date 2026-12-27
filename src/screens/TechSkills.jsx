@@ -2,7 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import SEO from "../components/SEO";
 
-const SITE_URL = "https://slaty.vercel.app";
+const SITE_URL = "https://www.slaty.online";
 
 const pageSchema = [
   {

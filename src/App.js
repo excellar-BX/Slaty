@@ -26,12 +26,12 @@ function App() {
   const organizationSchema = { 
     "@context": "https://schema.org", 
     "@type": "EducationalOrganization", 
-    "@id": "https://slaty.vercel.app/#organization", 
+    "@id": "https://www.slaty.online/#organization", 
     "name": "Slaty", 
-    "url": "https://slaty.vercel.app/", 
+    "url": "https://www.slaty.online/", 
     "logo": { 
       "@type": "ImageObject", 
-      "url": "https://slaty.vercel.app/slatylogo.png" 
+      "url": "https://www.slaty.online/slatylogo.png" 
     }, 
     "description": "Slaty is a learning platform that connects learners with tutors for academic subjects and practical technology skills.", 
     "knowsAbout": [ 
@@ -48,12 +48,12 @@ function App() {
   const websiteSchema = { 
     "@context": "https://schema.org", 
     "@type": "WebSite", 
-    "@id": "https://slaty.vercel.app/#website", 
-    "url": "https://slaty.vercel.app/", 
+    "@id": "https://www.slaty.online/#website", 
+    "url": "https://www.slaty.online/", 
     "name": "Slaty", 
     "inLanguage": "en-NG", 
     "publisher": { 
-      "@id": "https://slaty.vercel.app/#organization" 
+      "@id": "https://www.slaty.online/#organization" 
     } 
   };
 

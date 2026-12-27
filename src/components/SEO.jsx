@@ -1,6 +1,6 @@
 import { Helmet } from "react-helmet";
 
-const SITE_URL = "https://slaty.vercel.app";
+const SITE_URL = "https://www.slaty.online";
 const DEFAULT_DESCRIPTION =
   "Slaty connects learners with tutors for academic subjects and practical tech skills, helping them build knowledge, confidence, and career-ready skills.";
 
