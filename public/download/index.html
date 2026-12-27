@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Slaty Student — Live Classes, Tutors & CBT Practice</title>
+  <meta name="description" content="Installable Slaty Student Progressive Web App for live classes, verified tutors, CBT mock practice, and study communities." />
+  <meta name="theme-color" content="#121019" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Slaty" />
+  <link rel="manifest" href="/download/manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/download/icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/download/icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/download/styles.css?v=7" />
+</head>
+<body>
+  <div id="app" class="app-root">
+    <div class="boot-splash" id="boot-splash">
+      <img src="/download/icons/slaty-logo.png" alt="Slaty logo" class="boot-logo" />
+      <p class="boot-title">Slaty Student</p>
+      <div class="spinner" id="boot-spinner" aria-label="Loading"></div>
+      <p id="boot-status" style="font-size:13px;color:#a0a3bd;text-align:center;max-width:300px"></p>
+      <button type="button" id="boot-reset-btn" style="display:none;min-height:44px;padding:0 18px;border-radius:12px;background:#1de9b6;color:#091814;font-weight:700;font-size:14px">Reload App</button>
+    </div>
+  </div>
+  <div id="modal-root" aria-live="polite"></div>
+  <div id="toast-root" class="toast-stack" aria-live="polite"></div>
+  <script>
+    (function () {
+      var shown = false;
+      function showBootFallback(msg) {
+        if (shown) return;
+        var splash = document.getElementById("boot-splash");
+        if (!splash) return;
+        shown = true;
+        var status = document.getElementById("boot-status");
+        var spinner = document.getElementById("boot-spinner");
+        var btn = document.getElementById("boot-reset-btn");
+        if (spinner) spinner.style.display = "none";
+        if (status) status.textContent = msg;
+        if (btn) {
+          btn.style.display = "inline-flex";
+          btn.style.alignItems = "center";
+          btn.onclick = function () {
+            var finish = function () { window.location.reload(); };
+            if ("serviceWorker" in navigator) {
+              navigator.serviceWorker.getRegistrations().then(function (regs) {
+                return Promise.all(regs.map(function (r) { return r.unregister(); }));
+              }).then(function () {
+                return "caches" in window
+                  ? caches.keys().then(function (keys) { return Promise.all(keys.map(function (k) { return caches.delete(k); })); })
+                  : null;
+              }).finally(finish);
+            } else {
+              finish();
+            }
+          };
+        }
+      }
+      window.addEventListener("error", function () {
+        showBootFallback("Having trouble loading Slaty. Tap below to clear cache and reload.");
+      });
+      window.addEventListener("unhandledrejection", function () {
+        showBootFallback("Connection interrupted while loading Slaty. Tap below to reload.");
+      });
+      setTimeout(function () {
+        if (document.getElementById("boot-splash")) {
+          showBootFallback("Taking longer than usual to connect. Check your internet and tap Reload App.");
+        }
+      }, 6500);
+    })();
+  </script>
+  <script type="module" src="/download/js/app.js?v=7"></script>
+</body>
+</html>

@@ -5,11 +5,11 @@ import SEO from "../components/SEO";
 const pageSchema = {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "@id": "https://slaty.vercel.app/become-a-tutor#webpage",
-  "url": "https://slaty.vercel.app/become-a-tutor",
+  "@id": "https://www.slaty.online/become-a-tutor#webpage",
+  "url": "https://www.slaty.online/become-a-tutor",
   "name": "Become a Tutor with Slaty | Support Student Learning",
   "description": "Learn about tutoring with Slaty and register your interest in helping students understand challenging subjects.",
-  "isPartOf": { "@type": "WebSite", "@id": "https://slaty.vercel.app/#website", "name": "Slaty", "url": "https://slaty.vercel.app/" },
+  "isPartOf": { "@type": "WebSite", "@id": "https://www.slaty.online/#website", "name": "Slaty", "url": "https://www.slaty.online/" },
   "about": { "@type": "Thing", "name": "Tutoring and academic support" },
   "inLanguage": "en-NG"
 };

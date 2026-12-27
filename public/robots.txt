@@ -13,4 +13,4 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://slaty.vercel.app/sitemap.xml
+Sitemap: https://www.slaty.online/sitemap.xml

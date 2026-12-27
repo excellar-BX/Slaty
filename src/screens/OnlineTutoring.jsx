@@ -5,11 +5,11 @@ import SEO from "../components/SEO";
 const pageSchema = {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "@id": "https://slaty.vercel.app/online-tutoring#webpage",
-  "url": "https://slaty.vercel.app/online-tutoring",
+  "@id": "https://www.slaty.online/online-tutoring#webpage",
+  "url": "https://www.slaty.online/online-tutoring",
   "name": "Online Tutoring in Nigeria | Find Academic Help with Slaty",
   "description": "Connect with tutors and get help understanding challenging subjects with Slaty.",
-  "isPartOf": { "@type": "WebSite", "@id": "https://slaty.vercel.app/#website", "name": "Slaty", "url": "https://slaty.vercel.app/" },
+  "isPartOf": { "@type": "WebSite", "@id": "https://www.slaty.online/#website", "name": "Slaty", "url": "https://www.slaty.online/" },
   "about": { "@type": "Thing", "name": "Online tutoring and academic support" },
   "inLanguage": "en-NG"
 };

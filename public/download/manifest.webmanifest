@@ -1,0 +1,53 @@
+{
+  "name": "Slaty Student",
+  "short_name": "Slaty",
+  "description": "Find verified tutors, join live WebRTC classes, practice CBT mock exams, and collaborate in study communities.",
+  "start_url": "/download?mode=app",
+  "scope": "/download/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#121019",
+  "background_color": "#121019",
+  "lang": "en",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "/download/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/download/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/download/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "CBT Mock Practice",
+      "short_name": "CBT Mock",
+      "url": "/download?mode=app&tab=home&open=cbt",
+      "icons": [{ "src": "/download/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Live Classes",
+      "short_name": "Live",
+      "url": "/download?mode=app&tab=live",
+      "icons": [{ "src": "/download/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Study Communities",
+      "short_name": "Connect",
+      "url": "/download?mode=app&tab=connect",
+      "icons": [{ "src": "/download/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
